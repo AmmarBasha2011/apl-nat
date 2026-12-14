@@ -1,0 +1,20 @@
+{
+  "name": "nat",
+  "package": "nvidia-nat-config-optimizer",
+  "version": "1.0.0",
+  "title": "مكتبة nat للغة APL",
+  "description": "مكتبة nat للغة APL. كلمات عربية للغة APL تلف حزمة nat.",
+  "entry": "nat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvidia-nat-config-optimizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nat"
+}
